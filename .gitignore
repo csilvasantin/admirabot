@@ -1,0 +1,12 @@
+# Credenciales locales — NUNCA versionar
+.env
+*.env
+secrets.json
+secrets.local.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
